@@ -4,6 +4,6 @@ Nach  der  weihnachtlichen  Lektüre  des  Artikels  über  programmierbare fisc
 
 Der volle Artikel kann in der [ft:pedia 1/2018](https://ftcommunity.de/ftpedia_ausgaben/ftpedia-2018-1.pdf) ab Seite 53 nachgelesen werden.
 
-**Achtung: Im Artikel sind zwei Druckfehler:**
-- S.57 Abbildung 6 hat einen 10poligen Stecker für den I2C-Bus. Korrektur: Es ist ein 6-poliger Stecker.
-- S.60 Abbildung 14 zeigt die Einstellung für I2C-Modus mit der dezimalen Adresse 11. Der RoboPro-Treiber arbeitet jedoch mit der hexadezimalen Adresse 0x11. Korrektur: Die richtige Schalterstellung lautet ON-ON-ON-ON-ON-OFF-ON-ON-ON-OFF. (Alle auf ON, nur 6 und 10 auf OFF.)
+**Achtung! Im Artikel sind zwei Druckfehler:**
+* S.57 Abbildung 6 hat einen 10poligen Stecker für den I2C-Bus. Korrektur: Es ist ein 6-poliger Stecker.
+* S.60 Abbildung 14 zeigt die Einstellung für I2C-Modus mit der dezimalen Adresse 11. Der RoboPro-Treiber arbeitet jedoch mit der hexadezimalen Adresse 0x11. Korrektur: Die richtige Schalterstellung lautet ON-ON-ON-ON-ON-OFF-ON-ON-ON-OFF. (Alle auf ON, nur 6 und 10 auf OFF.)
